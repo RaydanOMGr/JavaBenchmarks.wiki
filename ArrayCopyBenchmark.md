@@ -1,6 +1,6 @@
 The [ArrayCopyBenchmark](https://github.com/RaydanOMGr/JavaBenchmarks/blob/master/src/jmh/java/me/andreasmelone/benchmarks/ArrayCopyBenchmark.java) tests whether `Arrays.copyOf` and a raw `System.arraycopy` show any difference in performance
 
-<img width="1606" height="140" alt="image" src="https://github.com/user-attachments/assets/c31da549-1706-430c-bf19-e940f2c3c8c1" />
+<img width="1000" height="120" alt="image" src="https://github.com/user-attachments/assets/c31da549-1706-430c-bf19-e940f2c3c8c1" /><br>
 <sup><sub>Visualized using https://jmh.morethan.io/</sub></sup>
 
 As you can see, there is virtually no difference in throughput between a direct `System.arraycopy` invocation and an `Arrays.copyOf` invocation
